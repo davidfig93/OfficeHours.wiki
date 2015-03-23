@@ -19,7 +19,7 @@ The default page when logging in as a staff member is the staff queues page. Thi
 The secondary page available to staff members is the history page which shows all entries ever logged. It contains a table with a search field that automatically filters all columns. All columns on this page are sortable in ascending and descendig order by clicking the column headers.
 
 
-![officehours](http://davidfig93.com/officehours.jpg)
+![officehours](http://davidfig93.com/officehours.jpg =250x)
 
 
 ###### Tools
